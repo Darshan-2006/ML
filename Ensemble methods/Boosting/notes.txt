@@ -1,0 +1,25 @@
+what is KNN?
+it is a supervised learning algorthim 
+and used for both regression and classification senarioes 
+it predicts the output by using distance formula
+it is a lazy algorithm
+
+during model training it just stores the information 
+
+when we use KNN?
+for small to medium size dataset 
+for non-linear data 
+recommendation systems
+anamoly detection
+distance based senarioes / similar patterns
+for example medical dataset, google map, product recommendation 
+
+when not to use KNN?
+for large or complex data
+when we have more irelavent features
+for noicy or outlier patterns
+
+
+how KNN works internally
+S1: it stores the information during model training
+S2: during prediction it uses euclidean distance or manhatten formula to predict the output
