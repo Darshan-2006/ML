@@ -1,0 +1,20 @@
+1. Explain Reinforcement Learning.
+2. What is the difference between Linear Regression and Logistic Regression?
+3. How do you handle non-linearity in data?
+4. Explain slope and intercept.
+5. What are weights in a machine learning model?
+6. Explain high variance.
+7. What is multicollinearity?
+8. What is the difference between MSE and MAE?
+9. What is regularization?
+10. What is generalization?
+11. What is the difference between standardization and normalization?
+12. What is the difference between Label Encoder and One-Hot Encoder?
+13. Explain the cost function.
+14. What is Gradient Descent, and why is it used?
+15. What is the difference between parameters and hyperparameters?
+16. What is a Decision Tree, and where is it used?
+17. What is the difference between bagging and boosting?
+18. Which algorithm can handle sentiment analysis with fewer samples?
+19. Which algorithm handles high complexity well?
+20. Explain the bias-variance tradeoff. (Answer: GridSearchCV)
