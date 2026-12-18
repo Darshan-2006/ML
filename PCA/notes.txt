@@ -1,0 +1,20 @@
+# Principal Component Analysis (PCA)
+
+## What is PCA?
+* It is an unsupervised learning technique which comes under dimensionality reduction.
+* It reduces the number of features while preserving feature importance as much as possible.
+
+## When to use PCA?
+* When multi-collinearity problem occurs
+* To reduce high variance
+* For 2D visualization:
+  * **SVC:** To check if the data is linearly separable or not
+  * **K-Means Clustering:** To visualize the clusters
+
+## Techniques it uses internally:
+1. Variance
+2. Covariance
+3. Standard Scaler
+4. Eigenvalues and Eigenvectors
+
+> **Note:** By using variance, it preserves the important information (e.g., 100 features -> reduced features).
